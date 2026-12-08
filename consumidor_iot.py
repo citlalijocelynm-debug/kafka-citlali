@@ -38,3 +38,4 @@ for msg in consumer:
     coleccion.insert_one(documento)
     print("Guardado:", documento)
 
+
