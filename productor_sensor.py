@@ -18,3 +18,4 @@ while True:
     producer.send('telemetria-bruta', mensaje)
     print("Enviado:", mensaje)
     time.sleep(1)
+

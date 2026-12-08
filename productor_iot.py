@@ -16,3 +16,4 @@ while True:
     producer.send('telemetria-iot', mensaje)
     print("Enviado:", mensaje)
     time.sleep(2)
+

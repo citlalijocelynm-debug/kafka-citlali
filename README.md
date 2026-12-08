@@ -53,3 +53,5 @@ Requiere que el pipeline de la Actividad 2 esté corriendo.
 - `productor_iot.py`, `consumidor_iot.py`: Actividad 1.
 - `productor_sensor.py`, `filtro_alertas.py`, `consumidor_mongodb.py`: Actividad 2.
 - `analisis_spark.py`, `guardar_spark.py`: Actividad 3.
+
+> README listo.

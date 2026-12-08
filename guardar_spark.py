@@ -53,3 +53,4 @@ query = df.writeStream \
     .start()
 
 query.awaitTermination()
+

@@ -18,3 +18,4 @@ consumer = KafkaConsumer(
 for msg in consumer:
     coleccion.insert_one(msg.value)
     print("Guardado en MongoDB:", msg.value)
+

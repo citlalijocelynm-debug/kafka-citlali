@@ -21,3 +21,4 @@ for msg in consumer:
         print("ALERTA >30:", datos)
     else:
         print("Descartado:", datos)
+
