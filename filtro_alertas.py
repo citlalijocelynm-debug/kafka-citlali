@@ -22,3 +22,4 @@ for msg in consumer:
     else:
         print("Descartado:", datos)
 
+
