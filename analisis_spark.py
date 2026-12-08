@@ -37,3 +37,4 @@ query = resultado.writeStream \
 
 query.awaitTermination()
 
+
